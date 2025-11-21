@@ -1,0 +1,7 @@
+[
+  {"name":"John Doe","age":28,"signup_date":"2021-05-14","active":true,"balance":1234.56,"notes":"New customer"},
+  {"name":"Jane Smith","age":null,"signup_date":"2020-12-01","active":false,"balance":null,"notes":"Missing age and balance"},
+  {"name":"Álvaro Núñez","age":35,"signup_date":"2019-06-15","active":true,"balance":250.00,"notes":null},
+  {"name":"Bob, Jr.","age":40,"signup_date":"2018-07-21T10:00:00Z","active":false,"balance":-12.50,"notes":"Overdraft"},
+  {"name":"Emily O'Connor","age":29,"signup_date":"2022-06-05","active":true,"balance":0.00,"notes":"Has apostrophe in name"}
+]

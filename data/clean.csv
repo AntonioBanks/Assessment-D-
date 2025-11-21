@@ -1,0 +1,6 @@
+name,age,signup_date,active,balance,notes
+"John Doe",28,2021-05-14,true,1234.56,New customer
+"Jane Smith",,2020-12-01,false,,Missing age and balance
+"Álvaro Núñez",35,2019-06-15,true,250.00,
+"Bob, Jr.",40,2018-07-21T10:00:00Z,false,-12.50,Overdraft
+"Emily O'Connor",29,2022-06-05,true,0.00,Has apostrophe in name
